@@ -1,0 +1,17 @@
+{
+  "clay_http_api_enrichment": {
+    "method": "POST",
+    "endpoint": "https://ut0IR2E2Nfsx5k8Z2.apify.actor/query",
+    "headers": {
+      "Authorization": "Bearer YOUR_APIFY_TOKEN",
+      "Content-Type": "application/json"
+    },
+    "body": {
+      "minNetAssetsGbp": 100000,
+      "maxItems": 25
+    },
+    "write_to_table_list_path": "items",
+    "sculptor_spec_url": "https://apify.com/mellowbot/uk-companies-house-pdf-financials.md",
+    "note": "Server Actor automatically caps JSON payload under 200 KB for Clay cell limits."
+  }
+}

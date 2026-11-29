@@ -1,0 +1,76 @@
+company_number,company_name,company_type,company_status,sic_codes_json,sic_sector,filing_type,accounts_type,period_end_date,currency,turnover_gbp,net_assets_gbp,fixed_assets_gbp,current_assets_gbp,cash_at_bank_gbp,creditors_due_within_1yr_gbp,employees,extraction_method
+14111992,OCS HOLDCO 1 LIMITED,ltd,active,"[""64209""]",Financial Services & Holding Companies,AA,audit-exemption-subsiduary,2025-12-31,GBP,,592268000,,,,,,colab_qwen25_vl_7b_bf16
+OC444784,ADIGIO INVESTMENT LLP,llp,active,[],General Corporate Services,AA,small,2024-12-31,GBP,,251858954,251922150,2914803,2880094,2977999,,colab_qwen25_vl_7b_bf16
+OC444785,BIDASOA INVESTMENT LLP,llp,active,[],General Corporate Services,AA,total-exemption-full,2025-12-31,USD,,230650609,228872337,1778272,1777880,130676,,colab_qwen25_vl_7b_bf16
+OC396986,WBA UK 1 LLP,llp,active,[],General Corporate Services,AA,full,2023-08-31,GBP,,-120900000,,,,396700000,,colab_qwen25_vl_7b_bf16
+OC302417,AVON CAPITAL ESTATES 1 LLP,llp,active,[],General Corporate Services,AA,group,2025-06-30,GBP,,112108580,147022015,16919958,6922504,6908173,,colab_qwen25_vl_7b_bf16
+09635163,DE NORA HOLDING (UK) LIMITED,ltd,active,"[""64209""]",Financial Services & Holding Companies,AA,small,2025-12-31,GBP,,-107952530,,,,,,colab_qwen25_vl_7b_bf16
+12031587,AI SKY UK BIDCO LIMITED,ltd,active,"[""64209""]",Financial Services & Holding Companies,AA,audit-exemption-subsiduary,2025-12-31,GBP,,-97407488,,,,,0,colab_qwen25_vl_7b_bf16
+12567144,BLACKMEAD FORESTRY LIMITED,ltd,active,"[""64209""]",Financial Services & Holding Companies,AA,total-exemption-full,2025-03-31,GBP,2414098,92776658,105415049,6747041,2141784,19112432,,colab_qwen25_vl_7b_bf16
+09211115,KINGSWAY MEZZ HOLD CO LIMITED,ltd,active,"[""64209""]",Financial Services & Holding Companies,AA,total-exemption-full,2026-03-31,GBP,,-68988988,100,0,0,68989088,0,colab_qwen25_vl_7b_bf16
+08008628,SWIFT ACQUISITIONS LIMITED,ltd,active,"[""70100""]",Head Offices & Management Consultancy,AA,total-exemption-full,2025-08-31,GBP,1380000,64936000,70351000,267000,6000,5682000,0,colab_qwen25_vl_7b_bf16
+11238037,GSH INVESTMENTS 5 LIMITED,ltd,active,"[""64209""]",Financial Services & Holding Companies,AA,unaudited-abridged,2025-09-30,GBP,,57062207,,57062207,,61772104,0,colab_qwen25_vl_7b_bf16
+13384731,CITIVEST LIMITED,ltd,active,"[""41100"", ""41201"", ""68100""]",Construction & Building Development,AA,total-exemption-full,2025-06-30,GBP,,50933981,51070450,1100153,685307,1236622,,colab_qwen25_vl_7b_bf16
+OC325497,GRAINGER TREASURY PROPERTY (2006) LLP,llp,active,[],General Corporate Services,AA,audit-exemption-subsiduary,2025-09-30,GBP,,50266351,48642351,1624000,,,,colab_qwen25_vl_7b_bf16
+OC428508,MACFOR LLP,llp,active,[],General Corporate Services,AA,total-exemption-full,2025-03-31,GBP,,47283403,46529963,932320,804575,178880,,colab_qwen25_vl_7b_bf16
+08305312,WBA LATIN AMERICA LIMITED,ltd,active,"[""64209""]",Financial Services & Holding Companies,AA,full,2025-08-31,GBP,,-46895000,,,,,,colab_qwen25_vl_7b_bf16
+OC377799,ASHMORE UTG LLP,llp,active,[],General Corporate Services,AA,full,2023-12-31,GBP,,-45680000,-10000000,-35680000,-1000000,1000000,,colab_qwen25_vl_7b_bf16
+OC437199,WOODS MEWS PARTNERS LLP,llp,active,[],General Corporate Services,AA,small,2025-06-30,GBP,,40377556,200,40386356,34135,9000,,colab_qwen25_vl_7b_bf16
+OC345822,DELAHAYE LLP,llp,active,[],General Corporate Services,AA,small,2025-12-31,GBP,,34730921,48430001,2859710,766,196934,0,colab_qwen25_vl_7b_bf16
+09737422,SEVERN TRENT GREEN POWER HOLDINGS LIMITED,ltd,active,"[""64209""]",Financial Services & Holding Companies,AA,full,2025-03-31,GBP,,34309000,,,1000,,,colab_qwen25_vl_7b_bf16
+06825371,HARROW ESTATES PLC,plc,active,"[""41100""]",Construction & Building Development,AA,audit-exemption-subsiduary,2025-06-29,GBP,,-33000000,,33000000,,,,colab_qwen25_vl_7b_bf16
+13794805,AQ SPHERE MIDCO LIMITED,ltd,active,"[""64209""]",Financial Services & Holding Companies,AA,audit-exemption-subsiduary,2025-12-31,GBP,,31478948,31501435,,,22487,,colab_qwen25_vl_7b_bf16
+01881778,DEVINE HOMES PLC,plc,active,"[""41202""]",Construction & Building Development,AA,full,2025-07-31,GBP,11500000,30400000,9300000,11500000,11500000,29600000,0,colab_qwen25_vl_7b_bf16
+SC573814,KEX HOLDINGS LIMITED,ltd,active,"[""68100""]",Real Estate & Property,AA,micro-entity,2025-08-31,GBP,,-26702377,3925611,106,,24711059,,colab_qwen25_vl_7b_bf16
+07836018,DECIBEL GROUP LONDON LIMITED,ltd,active,"[""64209""]",Financial Services & Holding Companies,AA,small,2025-01-31,GBP,,26461272,38423,26506860,1524,84011,0,colab_qwen25_vl_7b_bf16
+10728728,KINGSWOOD VILLAGE LIMITED,ltd,active,"[""41202""]",Construction & Building Development,AA,total-exemption-full,2025-12-31,GBP,,25523176,348,28269807,21186,2746979,,colab_qwen25_vl_7b_bf16
+11844915,CT SQUIRREL GROUP LTD,ltd,active,"[""64209""]",Financial Services & Holding Companies,AA,total-exemption-full,2025-05-31,GBP,,25505207,11144932,14436352,7924841,76077,,colab_qwen25_vl_7b_bf16
+OC437587,ANGLO TRADE PROPERTIES LLP,llp,active,[],General Corporate Services,AA,total-exemption-full,2026-03-31,GBP,,19372142,18800000,825686,546198,253544,0,colab_qwen25_vl_7b_bf16
+08709604,ACCURO FIDUCIARY SERVICES LIMITED,ltd,active,"[""64209""]",Financial Services & Holding Companies,AA,audit-exemption-subsiduary,2025-09-30,GBP,,17500000,,,,700000,,colab_qwen25_vl_7b_bf16
+OC427331,RIO DE LOS PAJAROS LLP,llp,active,[],General Corporate Services,AA,small,2025-12-31,GBP,,16535236,16535236,0,0,0,0,colab_qwen25_vl_7b_bf16
+OC421757,PACIFIC ASSET MANAGEMENT LLP,llp,active,[],General Corporate Services,AA,full,2026-03-31,GBP,,-16272636,,,,,,colab_qwen25_vl_7b_bf16
+10626999,BOULDEN HOLDINGS LIMITED,ltd,active,"[""64209""]",Financial Services & Holding Companies,AA,total-exemption-full,2025-10-31,GBP,,16064154,16242723,3181411,252583,1818087,,colab_qwen25_vl_7b_bf16
+11465390,PROJECT DAHL BIDCO LIMITED,ltd,active,"[""64209""]",Financial Services & Holding Companies,AA,audit-exemption-subsiduary,2025-08-31,GBP,,-15988425,,,,15988425,,colab_qwen25_vl_7b_bf16
+OC337434,CHENAVARI CREDIT PARTNERS LLP,llp,active,[],General Corporate Services,AA,full,2025-12-31,GBP,,14099275,,,,,,colab_qwen25_vl_7b_bf16
+12758984,LIBERATIS INVESTMENTS LIMITED,ltd,active,"[""64209""]",Financial Services & Holding Companies,AA,small,2025-12-31,GBP,,14040785,,58585,,,,colab_qwen25_vl_7b_bf16
+14316253,B KELLY HOLDINGS LIMITED,ltd,active,"[""64209""]",Financial Services & Holding Companies,AA,total-exemption-full,2025-10-31,GBP,,13685962,13754392,,,68430,1,colab_qwen25_vl_7b_bf16
+11926383,ROBIN RING LTD,ltd,active,"[""64209""]",Financial Services & Holding Companies,AA,total-exemption-full,2025-03-31,GBP,,13595278,,13595278,,13595168,2,colab_qwen25_vl_7b_bf16
+OC386381,NEVSKY CAPITAL PARTNERS LLP,llp,active,[],General Corporate Services,AA,total-exemption-full,2025-12-31,GBP,,13149006,,,,6903000,,colab_qwen25_vl_7b_bf16
+14535899,BALLAST NEDAM UK LTD,ltd,active,"[""64209""]",Financial Services & Holding Companies,AA,small,2025-12-31,GBP,,12876937,14971137,544841,544841,2639041,,colab_qwen25_vl_7b_bf16
+OC437456,BRACKNELL INVESTMENT LLP,llp,active,[],General Corporate Services,AA,small,2026-03-31,GBP,,12483844,20800000,1057943,565469,9374099,0,colab_qwen25_vl_7b_bf16
+OC442842,FIE CAPITAL LLP,llp,active,[],General Corporate Services,AA,micro-entity,2025-12-31,USD,,12406279,13388886,1014348,,21955,0,colab_qwen25_vl_7b_bf16
+OC382946,BARENTS SEA ENGINEERING & CONTRACTING LLP,llp,active,[],General Corporate Services,AA,total-exemption-full,2025-03-31,GBP,54555216,-11849527,,,,,,colab_qwen25_vl_7b_bf16
+14402046,CCG TOPCO LIMITED,ltd,active,"[""64209""]",Financial Services & Holding Companies,AA,total-exemption-full,2025-03-31,GBP,,11707078,4413027,8416483,8416482,1122432,,colab_qwen25_vl_7b_bf16
+07298533,HARRISON VARMA PROJECTS LIMITED,ltd,active,"[""41202""]",Construction & Building Development,AA,total-exemption-full,2026-02-28,GBP,,11438817,2470,26470928,98,15034581,1,colab_qwen25_vl_7b_bf16
+13542722,DIF (LSE GLENGALL ROAD) HOLDCO LIMITED,ltd,active,"[""64209""]",Financial Services & Holding Companies,AA,small,2025-12-31,GBP,,11161942,,633990,494350,,,colab_qwen25_vl_7b_bf16
+14445971,CERES INVESTMENT HOLDINGS LIMITED,ltd,active,"[""64209""]",Financial Services & Holding Companies,AA,micro-entity,2025-12-31,GBP,,10722114,10863334,25,,141246,0,colab_qwen25_vl_7b_bf16
+09890260,FIELDS PROPERTY LIMITED,ltd,active,"[""68209""]",Real Estate & Property,AA,total-exemption-full,2026-04-05,GBP,,10295584,9650590,2811571,407675,250331,1,colab_qwen25_vl_7b_bf16
+12871969,WEMBLEY W02 INVESTMENTS LIMITED,ltd,active,"[""41202""]",Construction & Building Development,AA,audit-exemption-subsiduary,2025-12-31,GBP,522819,10290458,,10290459,10719417,428958,,colab_qwen25_vl_7b_bf16
+07486797,EASY COMPOSITES LTD,ltd,active,"[""22210"", ""28990"", ""46750""]",General Corporate Services,AA,audit-exemption-subsiduary,2026-01-31,GBP,,10200604,342167,8958436,8980078,2318916,25,colab_qwen25_vl_7b_bf16
+OC313787,SITAC PARC BERLIN LLP,llp,active,[],General Corporate Services,AA,total-exemption-full,2026-04-05,GBP,,9952122,9600000,387087,93383,1965,,colab_qwen25_vl_7b_bf16
+OC345359,FISH BROTHERS PROPERTY INVESTMENT LLP,llp,active,[],General Corporate Services,AA,total-exemption-full,2026-03-31,GBP,,9655292,6549500,3529322,458442,960858,,colab_qwen25_vl_7b_bf16
+12058631,JTRE LONDON LTD,ltd,active,"[""64209""]",Financial Services & Holding Companies,AA,small,2024-12-31,GBP,,-9375200,63891,8672141,41957,14223157,,colab_qwen25_vl_7b_bf16
+14285184,BOB TOPCO LIMITED,ltd,active,"[""64209""]",Financial Services & Holding Companies,AA,small,2025-12-31,GBP,,-9304767,,1426637,,3438235,,colab_qwen25_vl_7b_bf16
+08106661,PHYSITRACK PLC,plc,active,"[""86900""]",Healthcare & Medical Services,AA,interim,2026-07-16,GBP,,9140013,13938335,2090644,164782,2619680,,colab_qwen25_vl_7b_bf16
+13615479,CHS GROUP LIMITED,ltd,active,"[""64209""]",Financial Services & Holding Companies,AA,micro-entity,2025-10-31,GBP,,9040000,9040000,,,,1,colab_qwen25_vl_7b_bf16
+OC422445,LO MGT READING LLP,llp,active,[],General Corporate Services,AA,total-exemption-full,2024-12-31,GBP,,8744282,8729834,20256,20255,5808,,colab_qwen25_vl_7b_bf16
+OC304786,CANTILLON CAPITAL MANAGEMENT LLP,llp,active,[],General Corporate Services,AA,full,2025-12-31,GBP,,8630815,,,,,,colab_qwen25_vl_7b_bf16
+14541348,MEXICO HOLDCO LIMITED,ltd,active,"[""64209""]",Financial Services & Holding Companies,AA,total-exemption-full,2025-12-31,GBP,,8430125,8431966,5125,5000,6966,0,colab_qwen25_vl_7b_bf16
+OC313161,GOLDENTREE ASSET MANAGEMENT UK LLP,llp,active,[],General Corporate Services,AA,full,2025-12-31,GBP,,-8426308,,,,,,colab_qwen25_vl_7b_bf16
+OC427404,QUADRANT HOLDCO CO-INVESTMENT LLP,llp,active,[],General Corporate Services,AA,total-exemption-full,2025-03-31,GBP,,8249220,8287028,11818,1448,49626,0,colab_qwen25_vl_7b_bf16
+13421375,BOLD INTERNATIONAL PROPERTIES HOLDINGS LIMITED,ltd,active,"[""64209""]",Financial Services & Holding Companies,AA,total-exemption-full,2025-10-31,GBP,,8216789,7902859,523588,414761,209658,2,colab_qwen25_vl_7b_bf16
+14286339,BOB BIDCO LIMITED,ltd,active,"[""64209""]",Financial Services & Holding Companies,AA,small,2025-12-31,GBP,,8022251,17726921,2218248,1981,11922918,,colab_qwen25_vl_7b_bf16
+09048980,S & O INVESTMENTS LIMITED,ltd,active,"[""68209""]",Real Estate & Property,AA,total-exemption-full,2025-05-31,GBP,,7590697,5844979,1782350,101915,36632,2,colab_qwen25_vl_7b_bf16
+OC323493,GARBSTORE TRADING LLP,llp,active,[],General Corporate Services,AA,total-exemption-full,2025-03-31,GBP,,7472942,22270,754582,179843,301450,13,colab_qwen25_vl_7b_bf16
+14077054,ASYST UK BIDCO LIMITED,ltd,active,"[""64209""]",Financial Services & Holding Companies,AA,total-exemption-full,2025-06-30,GBP,,7277142,7422441,494913,494913,64,,colab_qwen25_vl_7b_bf16
+NI679150,BRENT (N0. 190) LIMITED,ltd,active,"[""64209""]",Financial Services & Holding Companies,AA,total-exemption-full,2025-05-31,GBP,,7248298,1279956,11966125,7671125,1820936,1,colab_qwen25_vl_7b_bf16
+OC442761,CI HM HOLDINGS LLP,llp,active,[],General Corporate Services,AA,unaudited-abridged,2024-12-31,GBP,,7136823,1,7136972,7136972,150,,colab_qwen25_vl_7b_bf16
+08473871,VITL LIMITED,ltd,active,"[""64209""]",Financial Services & Holding Companies,AA,audit-exemption-subsiduary,2025-09-30,GBP,,7135027,7201069,2000000,,2066042,,colab_qwen25_vl_7b_bf16
+06674645,RP SUPPORT LIMITED,ltd,active,"[""28990""]",Machinery & Engineering Manufacturing,AA,small,2025-12-31,GBP,,-7091572,822189,7486422,465170,15400183,39,colab_qwen25_vl_7b_bf16
+OC432985,WOODSFORD LITIGATION FUNDING 6 LLP,llp,active,[],General Corporate Services,AA,full,2025-12-31,GBP,,-7000660,,,,,,colab_qwen25_vl_7b_bf16
+OC375410,TORRANCE WINDFARM LLP,llp,active,[],General Corporate Services,AA,small,2026-05-31,GBP,,6990968,6436600,554368,,1054368,0,colab_qwen25_vl_7b_bf16
+13335947,ABCA BIDCO LIMITED,ltd,active,"[""64209""]",Financial Services & Holding Companies,AA,audit-exemption-subsiduary,2025-09-30,GBP,,-6961052,,,,,,colab_qwen25_vl_7b_bf16
+10161767,MRH CORPORATE GROUP LIMITED,ltd,active,"[""64209""]",Financial Services & Holding Companies,AA,total-exemption-full,2025-03-31,GBP,,6921518,7500000,116731,461,695213,0,colab_qwen25_vl_7b_bf16
+13396833,DWF CONNECTED SERVICES INVESTMENTS LIMITED,ltd,active,"[""64209""]",Financial Services & Holding Companies,AA,audit-exemption-subsiduary,2025-04-30,GBP,,-6808745,7936245,2763726,,17508716,,colab_qwen25_vl_7b_bf16
+07602556,TWIN ATTITUDE UK LIMITED,ltd,active,"[""64209""]",Financial Services & Holding Companies,AA,total-exemption-full,2025-05-26,GBP,,6804368,3169490,5366825,23097,1584084,,colab_qwen25_vl_7b_bf16
+OC313135,WORTHING RETAIL LIMITED LIABILITY PARTNERSHIP,llp,active,[],General Corporate Services,AA,total-exemption-full,2025-12-31,GBP,5976,-6642900,,19659,19637,1079,,colab_qwen25_vl_7b_bf16

@@ -1,0 +1,172 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "UK Companies House PDF Balance Sheets Sample Dataset",
+  "type": "object",
+  "properties": {
+    "company_number": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "title": "Company Number",
+      "description": "Field `company_number` from uk-companies-house-pdf-financials.",
+      "example": "14111992"
+    },
+    "company_name": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "title": "Company Name",
+      "description": "Field `company_name` from uk-companies-house-pdf-financials.",
+      "example": "OCS HOLDCO 1 LIMITED"
+    },
+    "company_type": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "title": "Company Type",
+      "description": "Field `company_type` from uk-companies-house-pdf-financials.",
+      "example": "ltd"
+    },
+    "company_status": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "title": "Company Status",
+      "description": "Field `company_status` from uk-companies-house-pdf-financials.",
+      "example": "active"
+    },
+    "sic_codes_json": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "title": "Sic Codes Json",
+      "description": "Field `sic_codes_json` from uk-companies-house-pdf-financials.",
+      "example": "[\"64209\"]"
+    },
+    "sic_sector": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "title": "Sic Sector",
+      "description": "Field `sic_sector` from uk-companies-house-pdf-financials.",
+      "example": "Financial Services & Holding Companies"
+    },
+    "filing_type": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "title": "Filing Type",
+      "description": "Field `filing_type` from uk-companies-house-pdf-financials.",
+      "example": "AA"
+    },
+    "accounts_type": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "title": "Accounts Type",
+      "description": "Field `accounts_type` from uk-companies-house-pdf-financials.",
+      "example": "audit-exemption-subsiduary"
+    },
+    "period_end_date": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "title": "Period End Date",
+      "description": "Field `period_end_date` from uk-companies-house-pdf-financials.",
+      "example": "2025-12-31"
+    },
+    "currency": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "title": "Currency",
+      "description": "Field `currency` from uk-companies-house-pdf-financials.",
+      "example": "GBP"
+    },
+    "turnover_gbp": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "title": "Turnover Gbp",
+      "description": "Field `turnover_gbp` from uk-companies-house-pdf-financials.",
+      "example": 2414098
+    },
+    "net_assets_gbp": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "title": "Net Assets Gbp",
+      "description": "Field `net_assets_gbp` from uk-companies-house-pdf-financials.",
+      "example": 592268000
+    },
+    "fixed_assets_gbp": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "title": "Fixed Assets Gbp",
+      "description": "Field `fixed_assets_gbp` from uk-companies-house-pdf-financials.",
+      "example": 251922150
+    },
+    "current_assets_gbp": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "title": "Current Assets Gbp",
+      "description": "Field `current_assets_gbp` from uk-companies-house-pdf-financials.",
+      "example": 2914803
+    },
+    "cash_at_bank_gbp": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "title": "Cash At Bank Gbp",
+      "description": "Field `cash_at_bank_gbp` from uk-companies-house-pdf-financials.",
+      "example": 2880094
+    },
+    "creditors_due_within_1yr_gbp": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "title": "Creditors Due Within 1Yr Gbp",
+      "description": "Field `creditors_due_within_1yr_gbp` from uk-companies-house-pdf-financials.",
+      "example": 2977999
+    },
+    "employees": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "title": "Employees",
+      "description": "Field `employees` from uk-companies-house-pdf-financials.",
+      "example": 0
+    },
+    "extraction_method": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "title": "Extraction Method",
+      "description": "Field `extraction_method` from uk-companies-house-pdf-financials.",
+      "example": "colab_qwen25_vl_7b_bf16"
+    }
+  },
+  "required": [
+    "company_number"
+  ]
+}
