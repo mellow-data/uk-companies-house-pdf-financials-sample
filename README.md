@@ -1,10 +1,16 @@
+<p align="center">
+  <img src="https://mellowdata.net/logo.png" alt="Mellow Data logo" width="72" height="72">
+</p>
+
 # UK Companies House PDF Balance Sheets Sample Dataset
 
 Sample of private UK company balance sheets parsed from official Companies House PDF micro-entity and abridged AA filings into flat GBP columns.
 
-This repository contains a **75-row sample** (`data/sample.csv`, `data/sample.parquet`, `data/sample.jsonl`) from the live production database (**4,991 records** as of 2026-11-29).
+This repository contains a **75-row sample** (`data/sample.csv`, `data/sample.parquet`, `data/sample.jsonl`) from the live Mellow Data database (**4,991 records**; query `GET https://api.mellowdata.net/v1/health` for exact live counts).
 
-**Full live API and MCP Server on Apify:** [https://apify.com/mellowbot/uk-companies-house-pdf-financials](https://apify.com/mellowbot/uk-companies-house-pdf-financials) ($12 / 1,000 records)
+**Direct REST API & Remote MCP (Mellow Data):** [https://mellowdata.net](https://mellowdata.net) (`https://api.mellowdata.net/v1/uk-filings` | `https://api.mellowdata.net/mcp`)
+
+**Apify Store Actor:** [https://apify.com/mellowbot/uk-companies-house-pdf-financials](https://apify.com/mellowbot/uk-companies-house-pdf-financials) ($12 / 1,000 records)
 
 ## Common Use Cases
 
@@ -77,3 +83,7 @@ curl -X POST "https://ut0IR2E2Nfsx5k8Z2.apify.actor/query" \
 - Apify Store Actor & Interactive Input UI: https://apify.com/mellowbot/uk-companies-house-pdf-financials
 - Apify LLM Markdown Spec (for Clay Sculptor / agents): https://apify.com/mellowbot/uk-companies-house-pdf-financials.md
 - Apify MCP Server Registry: https://mcp.apify.com?tools=mellowbot/uk-companies-house-pdf-financials
+- Mellow Data Portal & Direct API Keys: https://mellowdata.net
+- Direct Edge REST Endpoint: `https://api.mellowdata.net/v1/uk-filings` (health: `https://api.mellowdata.net/v1/health`)
+- Direct Remote MCP Endpoint: `https://api.mellowdata.net/mcp`
+- Support: `hello@mellowdata.net`
